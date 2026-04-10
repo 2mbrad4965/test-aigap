@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The AI Gap System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #fff;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        h1 {
+            font-size: 2.5em;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+            text-align: center;
+        }
+        
+        h2 {
+            font-size: 1.8em;
+            color: #1a1a1a;
+            margin: 40px 0 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ff6b35;
+        }
+        
+        h3 {
+            font-size: 1.4em;
+            color: #2c2c2c;
+            margin: 30px 0 15px;
+        }
+        
+        .subheadline {
+            font-size: 1.3em;
+            color: #555;
+            text-align: center;
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+        
+        .highlight-box {
+            background: #fff3cd;
+            border-left: 5px solid #ff6b35;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .problem-box {
+            background: #f8d7da;
+            border-left: 5px solid #dc3545;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        .solution-box {
+            background: #d4edda;
+            border-left: 5px solid #28a745;
+            padding: 20px;
+            margin: 30px 0;
+        }
+        
+        ul, ol {
+            margin: 20px 0;
+            padding-left: 30px;
+        }
+        
+        li {
+            margin: 10px 0;
+        }
+        
+        .cta-button {
+            display: block;
+            background: #ff6b35;
+            color: white;
+            text-align: center;
+            padding: 20px 40px;
+            font-size: 1.3em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 40px auto;
+            max-width: 400px;
+            transition: background 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: #e55a2b;
+        }
+        
+        .price-box {
+            background: #f8f9fa;
+            border: 3px solid #ff6b35;
+            padding: 30px;
+            text-align: center;
+            margin: 40px 0;
+            border-radius: 10px;
+        }
+        
+        .price {
+            font-size: 3em;
+            color: #ff6b35;
+            font-weight: bold;
+        }
+        
+        .guarantee {
+            background: #e7f3ff;
+            border: 2px solid #0066cc;
+            padding: 20px;
+            margin: 30px 0;
+            border-radius: 5px;
+        }
+        
+        .module {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 5px;
+            border-left: 4px solid #ff6b35;
+        }
+        
+        .checklist {
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .checklist li:before {
+            content: "✅ ";
+            margin-right: 10px;
+        }
+        
+        .faq-item {
+            margin: 20px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+        }
+        
+        .faq-item strong {
+            color: #ff6b35;
+            display: block;
+            margin-bottom: 10px;
+        }
+        
+        hr {
+            border: none;
+            border-top: 2px solid #eee;
+            margin: 40px 0;
+        }
+        
+        .urgency {
+            background: #fff3cd;
+            border: 2px solid #ff6b35;
+            padding: 20px;
+            text-align: center;
+            margin: 30px 0;
+            border-radius: 5px;
+        }
+        
+        .emoji {
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 The AI Gap System</h1>
+        
+        <p class="subheadline">
+            <strong>Most People Are Falling Behind in AI… Here's How to Catch Up (Even If You're Not Technical)</strong>
+        </p>
+        
+        <div class="highlight-box">
+            <strong>Discover the simple system to use AI to save time, make money, and stay ahead—without coding, confusion, or overwhelm.</strong>
+        </div>
+        
+        <h2>⚠️ THE PROBLEM: The Gap Is Getting Bigger Every Day</h2>
+        
+        <p>Right now… something massive is happening.</p>
+        
+        <p>AI is changing:</p>
+        <ul>
+            <li>How work gets done</li>
+            <li>How money gets made</li>
+            <li>Who stays relevant… and who becomes obsolete</li>
+        </ul>
+        
+        <div class="problem-box">
+            <strong>But most people? They're stuck:</strong>
+            <ul>
+                <li>❌ <strong>Confused</strong> — Drowning in AI tools, updates, and hype</li>
+                <li>❌ <strong>Overwhelmed</strong> — Don't know where to start or what actually works</li>
+                <li>❌ <strong>Waiting too long</strong> — Thinking "I'll figure this out later"</li>
+            </ul>
+        </div>
+        
+        <p><strong>And every day they wait… the gap gets bigger.</strong></p>
+        
+        <p>While they're "researching," others are:</p>
+        <ul>
+            <li>Launching products in hours, not months</li>
+            <li>Automating tasks that used to take days</li>
+            <li>Building income streams that run while they sleep</li>
+        </ul>
+        
+        <div class="problem-box">
+            <strong>The AI Gap isn't coming. It's already here.</strong><br><br>
+            And if you're not using AI to move faster, you're already behind.
+        </div>
+        
+        <h2>🔥 THE TRUTH: AI Is Not Coming. It's Already Here.</h2>
+        
+        <p>Let me be direct:</p>
+        
+        <p><strong>Businesses are already using AI to:</strong></p>
+        <ul>
+            <li>Replace entire workflows (not just tasks)</li>
+            <li>Increase output 10x without adding headcount</li>
+            <li>Scale content, sales, and service simultaneously</li>
+        </ul>
+        
+        <p><strong>Which means…</strong></p>
+        
+        <p>Youre either <strong>using AI</strong> to compete…</p>
+        
+        <p><strong>Or you're competing against people who are.</strong></p>
+        
+        <p>There is no middle ground anymore.</p>
+        
+        <p>The freelancers, creators, and entrepreneurs who master AI now will have an <strong>unfair advantage</strong> for the next 5-10 years.</p>
+        
+        <p>Everyone else? They'll be trying to catch up to a moving target.</p>
+        
+        <h2>💡 THE OPPORTUNITY: You Don't Need to Be Technical</h2>
+        
+        <p>Here's the good news:</p>
+        
+        <p><strong>You don't need to:</strong></p>
+        <ul>
+            <li>❌ Learn to code</li>
+            <li>❌ Understand machine learning</li>
+            <li>❌ Spend months figuring this out</li>
+            <li>❌ Hire expensive developers</li>
+            <li>❌ Buy 20 different tools</li>
+        </ul>
+        
+        <div class="solution-box">
+            <strong>You just need a simple system.</strong>
+        </div>
+        
+        <p>A system that:</p>
+        <ul class="checklist">
+            <li>Shows you exactly what to do (step-by-step)</li>
+            <li>Gives you the exact tools that work</li>
+            <li>Provides templates and prompts (no guesswork)</li>
+            <li>Focuses on results, not theory</li>
+            <li>Works even if you start from zero</li>
+        </ul>
+        
+        <h2>🎯 THE SOLUTION: Introducing The AI Gap System</h2>
+        
+        <div class="highlight-box">
+            <strong>A step-by-step system to go from beginner → confident → making money with AI</strong>
+        </div>
+        
+        <p>This isn't another "AI course" that dumps information on you and hopes something sticks.</p>
+        
+        <p>This is a <strong>complete operating system</strong> for using AI to:</p>
+        <ul>
+            <li>Save hours every week</li>
+            <li>Create income opportunities</li>
+            <li>Stay ahead of the curve</li>
+            <li>Build real skills that compound</li>
+        </ul>
+        
+        <h2>📚 WHAT YOU'LL LEARN</h2>
+        
+        <div class="module">
+            <h3>Module 1: AI Foundations (Without the Fluff)</h3>
+            <ul>
+                <li>The 3 AI tools that actually matter (ignore everything else)</li>
+                <li>How to talk to AI so it gives you exactly what you need</li>
+                <li>The "prompt framework" that works for any task</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 2: Content Creation at Speed</h3>
+            <ul>
+                <li>Write blog posts, emails, and social content in minutes</li>
+                <li>The "content multiplier" method (1 idea → 10 pieces)</li>
+                <li>How to maintain YOUR voice while using AI</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 3: Automation & Workflows</h3>
+            <ul>
+                <li>Automate repetitive tasks without coding</li>
+                <li>Build simple systems that save 5-10 hours/week</li>
+                <li>Connect tools so they work while you sleep</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 4: The Money-Making Framework</h3>
+            <ul>
+                <li>5 proven ways to monetize AI skills</li>
+                <li>The "First $1K with AI" roadmap</li>
+                <li>How to identify opportunities others miss</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 5: AI for Service Businesses</h3>
+            <ul>
+                <li>Deliver client work faster (and charge more)</li>
+                <li>Scale without hiring</li>
+                <li>Create premium service packages</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 6: AI for Products & Digital Assets</h3>
+            <ul>
+                <li>Create ebooks, courses, and templates with AI</li>
+                <li>Build assets that generate passive income</li>
+                <li>Launch products in days, not months</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 7: Staying Ahead of the Curve</h3>
+            <ul>
+                <li>How to spot new AI opportunities early</li>
+                <li>The "AI-native" mindset shift</li>
+                <li>Building skills that won't become obsolete</li>
+            </ul>
+        </div>
+        
+        <div class="module">
+            <h3>Module 8-10: Implementation & Acceleration</h3>
+            <ul>
+                <li>Live build-along sessions</li>
+                <li>Troubleshooting common roadblocks</li>
+                <li>Advanced strategies for scaling</li>
+            </ul>
+        </div>
+        
+        <h2>🎁 WHAT'S INCLUDED</h2>
+        
+        <p><strong>The Complete AI Gap System:</strong></p>
+        
+        <ul class="checklist">
+            <li><strong>10 Step-by-Step Video Modules</strong> — Watch and implement at your own pace</li>
+            <li><strong>50+ Battle-Tested Prompts</strong> — Copy, paste, and get results immediately</li>
+            <li><strong>AI Content Templates</strong> — Fill-in-the-blank frameworks for any content type</li>
+            <li><strong>"First $1K with AI" Action Plan</strong> — Exact steps to generate your first AI-powered income</li>
+            <li><strong>Your Complete AI Content System</strong> — Never stare at a blank page again</li>
+            <li><strong>Private Community Access</strong> — Connect with others closing the AI gap</li>
+            <li><strong>Lifetime Updates</strong> — As AI evolves, so does the system</li>
+        </ul>
+        
+        <h2>👤 WHO THIS IS FOR</h2>
+        
+        <p><strong>This is for you if:</strong></p>
+        <ul class="checklist">
+            <li>You feel behind with AI and want to catch up fast</li>
+            <li>You want practical skills, not theoretical knowledge</li>
+            <li>You want to make money or grow a business using AI</li>
+            <li>You don't want complicated tech or coding</li>
+            <li>You value your time and want results quickly</li>
+            <li>You're willing to put in the work to build real skills</li>
+        </ul>
+        
+        <p><strong>This is NOT for you if:</strong></p>
+        <ul>
+            <li>❌ You want a "get rich quick" scheme</li>
+            <li>❌ You're not willing to actually implement what you learn</li>
+            <li>❌ You enjoy spending months figuring things out on your own</li>
+            <li>❌ You think AI is just a fad that will go away</li>
+        </ul>
+        
+        <h2>🎯 WHAT HAPPENS AFTER YOU GO THROUGH THE SYSTEM</h2>
+        
+        <p><strong>You'll be able to:</strong></p>
+        <ul class="checklist">
+            <li><strong>Understand AI clearly</strong> — No more confusion or overwhelm</li>
+            <li><strong>Use it daily</strong> — AI becomes a natural part of your workflow</li>
+            <li><strong>Move faster than 90% of people</strong> — While others are still "learning," you'll be doing</li>
+            <li><strong>Have real opportunities in front of you</strong> — Skills that translate to income</li>
+            <li><strong>Stay ahead as AI evolves</strong> — A foundation that compounds over time</li>
+        </ul>
+        
+        <div class="highlight-box">
+            <strong>Imagine:</strong>
+            <ul>
+                <li>Waking up and having AI draft your content while you drink coffee</li>
+                <li>Completing client projects in half the time (and doubling your rates)</li>
+                <li>Launching a product in a weekend instead of 3 months</li>
+                <li>Watching your AI-powered assets generate income while you focus on other things</li>
+            </ul>
+            <p><strong>This isn't science fiction. This is happening right now for people who know how to use AI.</strong></p>
+        </div>
+        
+        <h2>💰 THE INVESTMENT</h2>
+        
+        <div class="price-box">
+            <p><strong>The AI Gap System</strong></p>
+            <p style="text-decoration: line-through; color: #999;">Regular Price: $197</p>
+            <p class="price">$97</p>
+            <p><em>(Or 2 payments of $49)</em></p>
+            <br>
+            <p><strong>Why so affordable?</strong></p>
+            <p>Because I want to help as many people as possible close the AI gap before it gets harder to catch up.</p>
+            <p><strong>This price won't last forever.</strong></p>
+        </div>
+        
+        <div class="guarantee">
+            <h3>🛡️ OUR GUARANTEE</h3>
+            <p><strong>Try it risk-free for 7 days.</strong></p>
+            <p>Go through the system. Use the prompts. Implement what you learn.</p>
+            <p>If you don't feel more confident using AI…</p>
+            <p>If you don't see how this can save you time or create opportunities…</p>
+            <p><strong>Just email us and you don't pay.</strong></p>
+            <p>We'll refund every penny, no questions asked.</p>
+            <p><strong>You have nothing to lose and everything to gain.</strong></p>
+        </div>
+        
+        <h2>⏰ WHY YOU NEED TO ACT NOW</h2>
+        
+        <div class="urgency">
+            <strong>The AI Gap is widening every day.</strong>
+        </div>
+        
+        <p>Every week you wait:</p>
+        <ul>
+            <li>More people learn these skills</li>
+            <li>More competition enters the market</li>
+            <li>The "early adopter" advantage shrinks</li>
+            <li>It gets harder to catch up</li>
+        </ul>
+        
+        <p><strong>The people who start now will be:</strong></p>
+        <ul>
+            <li>The ones others ask for help</li>
+            <li>The ones charging premium rates</li>
+            <li>The ones with established AI-powered systems</li>
+            <li>The ones who saw the wave coming and rode it</li>
+        </ul>
+        
+        <p><strong>The people who wait will be:</strong></p>
+        <ul>
+            <li>Trying to learn what others already know</li>
+            <li>Competing in a crowded market</li>
+            <li>Wondering why it's so hard to get started</li>
+            <li>Playing catch-up to a moving target</li>
+        </ul>
+        
+        <p><strong>Which group do you want to be in?</strong></p>
+        
+        <a href="#" class="cta-button">YES! Give Me The AI Gap System →</a>
+        
+        <h2>❓ FREQUENTLY ASKED QUESTIONS</h2>
+        
+        <div class="faq-item">
+            <strong>Q: Do I need to be technical or know how to code?</strong>
+            <p>A: Not at all. This system is designed for non-technical people. If you can use a computer and follow step-by-step instructions, you can do this.</p>
+        </div>
+        
+        <div class="faq-item">
+            <strong>Q: How long will it take to go through the system?</strong>
+            <p>A: Most people complete the core training in 2-3 weeks, implementing as they go. You have lifetime access, so you can go at your own pace.</p>
+        </div>
+        
+        <div class="faq-item">
+            <strong>Q: What if AI changes? Will this become outdated?</strong>
+            <p>A: The system includes lifetime updates. As AI evolves, we update the training. Plus, you'll learn foundational principles that apply regardless of which tools are popular.</p>
+        </div>
+        
+        <div class="faq-item">
+            <strong>Q: How is this different from free AI content on YouTube?</strong>
+            <p>A: Free content gives you fragments. This is a complete, step-by-step system with prompts, templates, and a clear path from beginner to income. You could piece it together yourself, but it would take months and you'd still miss key pieces.</p>
+        </div>
+        
+        <div class="faq-item">
+            <strong>Q: What if I don't have a business yet?</strong>
+            <p>A: Perfect. You'll learn how to identify opportunities and build AI-powered income streams from scratch. Many of our most successful students started with no business.</p>
+        </div>
+        
+        <div class="faq-item">
+            <strong>Q: Can I really make money with this?</strong>
+            <p>A: The system shows you 5 proven ways to monetize AI. Whether you want to freelance, create products, or optimize an existing business, there are real opportunities. But like anything, it requires implementation.</p>
+        </div>
+        
+        <h2>🎯 YOUR CHOICE</h2>
+        
+        <div class="problem-box">
+            <strong>Option 1:</strong> Keep doing what you're doing. Stay confused about AI. Watch the gap get bigger. Hope you figure it out eventually.
+        </div>
+        
+        <div class="solution-box">
+            <strong>Option 2:</strong> Get a proven system. Learn exactly what to do. Start using AI to save time and create opportunities. Close the gap while others are still watching.
+        </div>
+        
+        <p><strong>The AI Gap System is your shortcut.</strong></p>
+        
+        <p>Not because it skips the work…</p>
+        
+        <p>But because it gives you the exact roadmap so you don't waste time figuring it out alone.</p>
+        
+        <a href="#" class="cta-button">Get The AI Gap System Now →</a>
+        
+        <div class="guarantee">
+            <p><strong>Remember:</strong> You have a 7-day guarantee. Try it risk-free. If it's not for you, get a full refund.</p>
+            <br>
+            <p><strong>But if it is for you…</strong></p>
+            <p>This could be the moment you look back on as when everything changed.</p>
+            <p>When you stopped watching AI from the sidelines…</p>
+            <p>And started using it to build the future you want.</p>
+        </div>
+        
+        <a href="#" class="cta-button">YES! I'm Ready to Close the AI Gap →</a>
+        
+        <hr>
+        
+        <p style="text-align: center; color: #666;">© 2026 AI Gap System. All rights reserved.</p>
+    </div>
+</body>
+</html>
