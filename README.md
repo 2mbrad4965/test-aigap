@@ -1,1 +1,1 @@
-# AI Gap System
+# AI Gap System - Sales Page
